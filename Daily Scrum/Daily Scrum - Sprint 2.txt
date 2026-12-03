@@ -1,0 +1,15 @@
+Daily Scrum - Sprint 2
+
+Thomas :
+Le sprint dernier, j'étais pas là.
+Ce sprint, je vais modifié ma User Story et continuer mon travail sur mon journal bien-être une fois qu'il aura été review par la PO.
+
+Dylan :
+Le sprint dernier, j'ai corriger les formules Excel, le qu'on puisse trier par date, j'ai corrigé les bugs de ma base de données et on a review le projet avec la PO.
+Ce sprint, je vais ajouter des valeur à ma liste déroulante de choix pour remplir un champ. Je dois changer l'ordre des champs dans le formulaire et traiter les messages d'erreurs. Je dois trouvé une alternative de l'emoji de la flamme pour déterminer l'intensité.
+Le sprint dernier, les bugs ont pris du temps a résoudre mais dans l'ensemble tout fonctionne.
+
+Théo :
+Le sprint dernier, j'ai terminé mon journal nutrition et la PO l'a review.
+Ce sprint, je vais réglé les détails à changer que la PO m'a demandé de modifier et si le temps le permet, je vais faire les indicateurs simple de l'application.
+Le sprint dernier, on remarqué que nous utilisions pas les mêmes normes de nommage et que nous avions pas de DoD en commun.
