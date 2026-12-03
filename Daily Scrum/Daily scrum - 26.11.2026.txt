@@ -1,0 +1,14 @@
+Daily scrum - 26.11.2026
+En groupe : La dernière fois on a commencé par regarder l'application app sheet ensemble pour comprendre comment le programme fonctionnait, puis on s'est tous attribué un menu à effectuer.
+
+
+- Théo a fait la partie la partie "nutrition" et utilisé son compte pour Google pour créer l'application, et le document google sheet. Il a travail sur une copie du fichier pour éviter les erreurs de sauvegarde.
+- (Dylan) j'ai avancé la partie "sport" de l'application et créer ma feuille Google Sheet pour les données, j'ai directement travaillé sur le fichier original pour éviter de devoir recréer les étapes une seconde fois.
+- Thomas était le Scrum Master et a fait la partie "bien être" sur son propre fichier.
+- Barrat est absent cette semaine.
+
+La prochaine fois nous devons tous finir nos étapes et appliquer les corrections du Scrum Owner.
+
+------------------------------------------------------------------------------------------------
+
+Review

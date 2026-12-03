@@ -1,5 +1,7 @@
 Daily Scrum - Sprint 2
 
+SM : Théo Hinkel
+
 Thomas :
 Le sprint dernier, j'étais pas là.
 Ce sprint, je vais modifié ma User Story et continuer mon travail sur mon journal bien-être une fois qu'il aura été review par la PO.
